@@ -7,6 +7,7 @@
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -28,7 +29,7 @@ Este repositório reúne anotações, exercícios e projetos de cada etapa, com 
 | [1. Fundamentos](./01-fundamentos) | dez/2026 – fev/2027 | Java, orientação a objetos, coleções, SQL e Git | 🟢 Em andamento |
 | [2. Backend](./02-backend) | mar/2027 – abr/2027 | Spring Boot, APIs REST, Spring Data JPA, PostgreSQL e Spring Security (JWT) | 🔜 Próxima |
 | [3. Qualidade e entrega](./03-qualidade-e-entrega) | mai/2027 | Testes com JUnit e Mockito, Docker e CI/CD | ⏳ Planejada |
-| [Projetos](./projetos) | contínuo | Aplicações completas para o portfólio | ⏳ Planejada |
+| [Projetos](./projetos) | contínuo | Aplicações completas para o portfólio | 🟢 Em andamento |
 
 > 📅 **Meta para junho de 2027:** portfólio revisado e candidaturas enviadas para estágio em Backend Java.
 
@@ -49,8 +50,8 @@ Cada etapa tem um `README.md` com o conteúdo, o checklist de progresso e os exe
 - **Linguagem:** Java 25 (LTS)
 - **Build:** Maven
 - **IDE:** IntelliJ IDEA ou VS Code
-- **Banco de dados:** PostgreSQL
-- **Sistema:** Linux
+- **Banco de dados:** PostgreSQL e MySQL
+- **Sistema:** Windows 11
 
 ## 📌 Convenção de commits
 
