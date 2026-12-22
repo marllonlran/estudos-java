@@ -4,7 +4,7 @@ Projetos completos desenvolvidos ao longo da trilha, pensados para o portfólio.
 
 | Projeto | Etapa | Tecnologias | Status |
 | :-- | :-- | :-- | :-- |
-| [Formulário de Contato com Backend](https://github.com/marllonlran/formulario-contato-faculdade) | 2. Backend (antecipado) | Java · Spring Boot · Spring Data JPA · MySQL · JUnit · Docker | ✅ Concluído |
+| [Formulário de Contato com Backend](https://github.com/marllonlran/formulario-contato-faculdade) | 2. Backend (antecipado) | Java · Spring Boot · Spring Security · Spring Data JPA · MySQL · JUnit · Docker | ✅ Concluído |
 | Sistema de biblioteca no terminal | 1. Fundamentos | Java · POO · JDBC · PostgreSQL | ⏳ Planejado |
 | API REST de gestão hoteleira | 2. Backend | Spring Boot · Spring Data JPA · PostgreSQL · JWT | ⏳ Planejado |
 | API de gestão hoteleira em produção | 3. Qualidade e entrega | JUnit · Mockito · Docker · GitHub Actions | ⏳ Planejado |
