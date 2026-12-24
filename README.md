@@ -1,8 +1,8 @@
 <div align="center">
 
-# ☕ Estudos Java
+# ☕ Java Studies
 
-**Minha trilha de estudos em desenvolvimento Backend com Java e Spring Boot**
+**My learning path in Backend development with Java and Spring Boot**
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
@@ -16,56 +16,56 @@
 
 ---
 
-## 🎯 Objetivo
+## 🎯 Goal
 
-Construir uma base sólida em desenvolvimento **Backend com Java**, do zero ao avançado, para começar um **estágio em junho de 2027**.
+Build a solid foundation in **Backend development with Java**, from the basics to advanced topics, and start an **internship in June 2027**.
 
-Este repositório reúne anotações, exercícios e projetos de cada etapa, com o progresso registrado em commits.
+This repository brings together notes, exercises and projects from each stage, with progress tracked through commits.
 
-## 🧭 Trilha de estudos
+## 🧭 Learning path
 
-| Etapa | Período | Foco | Status |
+| Stage | Timeline | Focus | Status |
 | :-- | :-- | :-- | :-- |
-| [1. Fundamentos](./01-fundamentos) | dez/2026 – fev/2027 | Java, orientação a objetos, coleções, SQL e Git | 🟢 Em andamento |
-| [2. Backend](./02-backend) | mar/2027 – abr/2027 | Spring Boot, APIs REST, Spring Data JPA, PostgreSQL e Spring Security (JWT) | 🔜 Próxima |
-| [3. Qualidade e entrega](./03-qualidade-e-entrega) | mai/2027 | Testes com JUnit e Mockito, Docker e CI/CD | ⏳ Planejada |
-| [Projetos](./projetos) | contínuo | Aplicações completas para o portfólio | 🟢 Em andamento |
+| [1. Fundamentals](./01-fundamentals) | Dec 2026 – Feb 2027 | Java, object-oriented programming, collections, SQL and Git | 🟢 In progress |
+| [2. Backend](./02-backend) | Mar 2027 – Apr 2027 | Spring Boot, REST APIs, Spring Data JPA, PostgreSQL and Spring Security (JWT) | 🔜 Up next |
+| [3. Quality and delivery](./03-quality-and-delivery) | May 2027 | Testing with JUnit and Mockito, Docker and CI/CD | ⏳ Planned |
+| [Projects](./projects) | ongoing | Complete applications for my portfolio | 🟢 In progress |
 
-> 📅 **Meta para junho de 2027:** portfólio revisado e candidaturas enviadas para estágio em Backend Java.
+> 📅 **Target for June 2027:** portfolio reviewed and applications submitted for Java Backend internships.
 
-## 📁 Estrutura do repositório
+## 📁 Repository structure
 
 ```text
-estudos-java/
-├── 01-fundamentos/          # Sintaxe, POO, coleções, exceções, SQL e Git
-├── 02-backend/              # Spring Boot, APIs REST, JPA e banco de dados
-├── 03-qualidade-e-entrega/  # Testes, Docker e integração contínua
-└── projetos/                # Projetos completos para o portfólio
+java-studies/
+├── 01-fundamentals/          # Syntax, OOP, collections, exceptions, SQL and Git
+├── 02-backend/               # Spring Boot, REST APIs, JPA and databases
+├── 03-quality-and-delivery/  # Testing, Docker and continuous integration
+└── projects/                 # Complete portfolio projects
 ```
 
-Cada etapa tem um `README.md` com o conteúdo, o checklist de progresso e os exercícios. As pastas de anotações e exercícios são criadas conforme cada etapa avança.
+Each stage has a `README.md` with its content, progress checklist and exercises. The notes and exercises folders are created as each stage moves forward.
 
-## 🛠️ Ambiente
+## 🛠️ Environment
 
-- **Linguagem:** Java 25 (LTS)
+- **Language:** Java 25 (LTS)
 - **Build:** Maven
-- **IDE:** IntelliJ IDEA ou VS Code
-- **Banco de dados:** PostgreSQL e MySQL
-- **Sistema:** Windows 11
+- **IDE:** IntelliJ IDEA or VS Code
+- **Databases:** PostgreSQL and MySQL
+- **Operating system:** Windows 11
 
-## 📌 Convenção de commits
+## 📌 Commit convention
 
-Uso [Conventional Commits](https://www.conventionalcommits.org/pt-br/v1.0.0/) em português:
+I use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) in English:
 
-- `feat:` novo exercício ou projeto
-- `docs:` anotações e READMEs
-- `fix:` correção de código
-- `refactor:` melhoria de código sem mudar o comportamento
-- `test:` testes
+- `feat:` new exercise or project
+- `docs:` notes and READMEs
+- `fix:` code fix
+- `refactor:` code improvement with no behavior change
+- `test:` tests
 
-## 👤 Autor
+## 👤 Author
 
-**Marllon Lorran** · Estudante de Engenharia de Software na UNIPÊ
+**Marllon Lorran** · Software Engineering student at UNIPÊ
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marllonlran/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/marllonlran)
